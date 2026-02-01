@@ -1,0 +1,32 @@
+[
+  {
+    "author": "HR Team",
+    "has_at": true,
+    "has_email": true,
+    "emails": [
+      "nikunjbharti1111@gmail.com"
+    ],
+    "phones": [],
+    "has_domain": true,
+    "domains": [
+      "TestCompanyA.com"
+    ],
+    "post_url": "https://linkedin.com/posts/test-job-1",
+    "post_text": "We are hiring for a Data Scientist role. Experience required: 2-3 yrs. Strong skills in Python, SQL, Machine Learning, and basic exposure to GenAI tools are preferred."
+  },
+  {
+    "author": "Recruitment Team",
+    "has_at": true,
+    "has_email": true,
+    "emails": [
+      "ynikunj159@gmail.com"
+    ],
+    "phones": [],
+    "has_domain": true,
+    "domains": [
+      "TestCompanyB.ai"
+    ],
+    "post_url": "https://naukri.com/job-listings/test-job-2",
+    "post_text": "Opening for Junior Data Scientist. Experience: 0-4 yrs. Must have hands-on experience with Python, Pandas, Scikit-learn, SQL, and data visualization tools."
+  }
+]
